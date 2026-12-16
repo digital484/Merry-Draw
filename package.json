@@ -8,12 +8,13 @@
     "node": ">=22.13"
   },
   "scripts": {
-    "start": "node server/index.js",
+    "start": "node server.js",
     "test": "node --test test/unit.test.js",
     "test:acceptance": "node test/acceptance.mjs"
   },
   "dependencies": {
-    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
+    "express": "^4.0.0"
   },
   "devDependencies": {
     "@fontsource/bebas-neue": "^5.3.1",
